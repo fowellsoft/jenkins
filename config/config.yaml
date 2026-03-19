@@ -1,0 +1,41 @@
+# Entorno sobrel el que ejecutar el script
+environment: ci
+
+jenkins_ci:
+  base_url: "https://jenk30.es.telefonica/"
+  jsessionid: "JSESSIONID.d5bf5ddf"
+  jsessionid_value: "node0ppxtee4tjcee1mevnnnfslk5h44484.node0"
+  verify: true            # true/false o ruta a CA
+  certificate_path: "config/telefonica.crt" # ruta a CA, null para usar el sistema
+  timeout: 30
+  max_login_retries: 2
+  scheduleId: "CI"
+  appName: "FUTR"
+  activeTypeList:
+    - "cnt-node"
+    - "srv-nuc-jee"
+    - "cnt"
+    - "res-nuc-jee"
+    - "srv-nuc-soa"
+    - "srv-exp-osb"
+  currentVersion: "2606"
+
+jenkins_release:
+  base_url: "https://jenkrel30.es.telefonica/"
+  jsessionid: "JSESSIONID.327fcd16"
+  jsessionid_value: "node0csr1qz2mzjlnghns0yr1q6am106824.node0"
+  verify: true            # true/false o ruta a CA
+  certificate_path: "config/telefonica.crt" # ruta a CA, null para usar el sistema
+  timeout: 30
+  max_login_retries: 2
+  scheduleId: "RELEASE"
+  appName: "FUTR"
+  activeTypeList:
+    - "cnt-node"
+#    - "srv-nuc-jee"
+#    - "cnt"
+#    - "res-nuc-jee"
+#    - "srv-nuc-soa"
+#    - "srv-exp-osb"
+  currentVersion: "2606"
+
